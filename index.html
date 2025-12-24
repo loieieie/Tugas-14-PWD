@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tugas PWD 14</title>
+</head>
+<body>
+
+    <h2>Form Input Pengulangan Angka</h2>
+    <input type="number" id="inputAngka" placeholder="Masukkan batas angka">
+    <button onclick="prosesPengulangan()">Tampilkan Hasil</button>
+
+    <div id="hasil"></div>
+
+    <script language="JavaScript">
+        function prosesPengulangan() {
+            var iterasi = document.getElementById("inputAngka").value;
+            var output = "";
+
+            for (var i = 1; i <= iterasi; i++) {
+                
+                if (i % 15 == 0) {
+                    output += "WEB<br>";
+                } 
+                else if (i % 5 == 0) {
+                    output += "Unindra<br>";
+                } 
+                else if (i % 3 == 0) {
+                    output += "TI<br>";
+                } 
+                else {
+                    output += "Ini angka " + i + "<br>";
+                }
+            }
+
+            document.getElementById("hasil").innerHTML = output;
+        }
+    </script>
+
+</body>
+</html>
